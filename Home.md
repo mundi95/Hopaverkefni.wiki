@@ -6,3 +6,4 @@ Okkar verkefni er Kvikmyndasafn sem er tengt og fær upplýsingar úr gagnagrunn
 	Næstu skref hefðu verið að bæta inn mynd fyrir hverja mynd, þannig þegar væri smellt á mynd í ListView hefði komið mynd af myndinni. Hefði mátt bæta inn fleiri flokkunar aðferðum. 
 
 Unnið var saman í tímum.
+https://www.youtube.com/watch?v=mavPTGrKHp0
